@@ -1,0 +1,54 @@
+# CRITICAL: Never commit credentials
+.claude/auth/auth.md
+.claude/auth/*.local.md
+.claude/**/secrets.md
+.claude/**/*-secrets.md
+
+# Keep templates
+!.claude/auth/auth-template.md
+!.claude/auth/README.md
+
+# Project web
+projectweb/dist/
+projectweb/node_modules/
+projectweb/data/*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Test results
+test-results.json
+
+# Deployment
+deployment-history.json
